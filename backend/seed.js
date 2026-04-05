@@ -6,81 +6,98 @@ const Level = require('./model/levelmodel'); // Model ka sahi path
 dotenv.config();
 
 const levelsData = [
-    {
-        levelNumber: 1,
-        title: "Zero-Shot Prompting",
-        description: "Direct instructions dena seekhein bina kisi example ke.",
-        content: [
-            {
-                topicTitle: "Zero-Shot Kya Hai?",
-                text: "Jab hum AI ko bina kisi context ya example ke seedha task dete hain, use Zero-shot kehte hain.",
-                examplePrompt: "Write a 50-word story about a robot who loves chai.",
-                aiResponseExample: "Once there was a robot named Chai-Bot..."
-            }
-        ],
-        practiceTask: {
-            instruction: "AI se kaho ki wo 'JavaScript' ko 1 line mein define kare.",
-            hint: "Directly ask: Define JavaScript in one line.",
-            expectedKeywords: ["programming", "language", "web"]
-        },
-        questions: [
-            {
-                questionText: "Zero-shot prompting mein hum kitne examples dete hain?",
-                options: ["Zero (Direct instruction)", "Kam se kam ek", "Das se zyada"],
-                correctOptionIndex: 0
-            }
-        ]
+  // LEVEL 1: Foundations (Jo aapke paas pehle se hai, uska professional version)
+  {
+    "levelNumber": 1,
+    "title": "Foundations of Prompt Engineering",
+    "description": "Master the core structure of effective communication with Large Language Models (LLMs).",
+    "content": [
+      {
+        "topicTitle": "1. The 4-Pillar Framework",
+        "text": "Professional prompting relies on four pillars: Instruction (Task), Context (Background), Input Data (Information), and Output Indicators (Format). Specificity reduces AI hallucinations and ensures higher accuracy.",
+        "examplePrompt": "Explain Python.",
+        "aiResponseExample": "Act as a Senior Python Developer. Explain the concept of 'Decorators' using a real-world analogy of a gift wrapper. Output: 3 bullet points."
+      }
+    ],
+    "practiceTask": {
+      "instruction": "Design a persona-based prompt for a Project Manager discussing 'API Latency' risks.",
+      "hint": "Start with 'Act as a...' and define your output format.",
+      "expectedKeywords": ["Persona", "Manager", "Risk"]
     },
-    {
-        levelNumber: 2,
-        title: "Persona Prompting",
-        description: "AI ko ek specific role (Expert, Teacher, etc.) assign karke output customize karein.",
-        content: [
-            {
-                topicTitle: "Role Playing with AI",
-                text: "AI ka behavior badalne ke liye hum use ek persona dete hain, jaise 'Act as a Senior Developer'.",
-                examplePrompt: "Act as a fitness coach and suggest a 1-minute morning stretch.",
-                aiResponseExample: "Alright champ! Let's start with a deep overhead stretch..."
-            }
-        ],
-        practiceTask: {
-            instruction: "AI ko 'History Teacher' banakar Akbar ke baare mein puchiye.",
-            hint: "Start with: You are a History Teacher. Tell me about Akbar.",
-            expectedKeywords: ["Akbar", "History", "King"]
-        },
-        questions: [
-            {
-                questionText: "Persona prompting se main fayda kya hota hai?",
-                options: ["AI ki speed badhti hai", "Output ka tone aur perspective change hota hai", "AI ki memory badhti hai"],
-                correctOptionIndex: 1
-            }
-        ]
+    "questions": [
+      {
+        "questionText": "Which pillar is responsible for defining the 'Persona' or 'Background Information'?",
+        "options": ["Instruction", "Context", "Input Data", "Output Indicator"],
+        "correctOptionIndex": 1
+      }
+    ]
+  },
+
+  // LEVEL 2: Persona & Role-Play (Professional Version)
+  {
+    "levelNumber": 2,
+    "title": "Persona & Behavioral Engineering",
+    "description": "Learn to manipulate AI behavior and tone by assigning specific professional roles.",
+    "content": [
+      {
+        "topicTitle": "1. Strategic Role Assignment",
+        "text": "By assigning a 'Persona', you force the AI to use specific domain knowledge and vocabulary. A 'Full Stack Developer' persona will provide more technical code than a general 'Assistant'.",
+        "examplePrompt": "Give me career advice.",
+        "aiResponseExample": "Act as a Tech Career Coach with 20 years of experience in Silicon Valley. Analyze the current demand for MERN stack and provide a 3-step roadmap for a junior dev."
+      },
+      {
+        "topicTitle": "2. Tone and Audience Calibration",
+        "text": "Persona prompting isn't just about 'who' the AI is, but 'who' it is talking to. You must specify the target audience (e.g., stakeholders, kids, or technical peers).",
+        "examplePrompt": "Explain React.",
+        "aiResponseExample": "Act as a Senior Lead. Explain React's Virtual DOM to a Non-Technical CEO using a 'Bank Ledger' analogy. Keep it professional and concise."
+      }
+    ],
+    "practiceTask": {
+      "instruction": "Act as a Senior Security Researcher. Explain 'SQL Injection' to a 10-year-old using a 'Library' analogy.",
+      "hint": "Define both the Persona (Researcher) and the Audience (10-year-old).",
+      "expectedKeywords": ["Security", "Injection", "Library", "Analogy"]
     },
-    {
-        levelNumber: 3,
-        title: "Few-Shot Prompting",
-        description: "AI ko kuch examples dekar complex pattern samjhana.",
-        content: [
-            {
-                topicTitle: "Learning from Examples",
-                text: "Jab task complex ho, toh hum AI ko 2-3 examples dete hain taaki wo pattern samajh sake.",
-                examplePrompt: "Input: Happy -> Output: Positive. Input: Sad -> Output: Negative. Input: Excited -> Output: ?",
-                aiResponseExample: "Positive"
-            }
-        ],
-        practiceTask: {
-            instruction: "AI ko 2 examples dijiye 'Fruit -> Color' ke aur teesra puchiye.",
-            hint: "Format: Apple: Red, Banana: Yellow, Grapes: ?",
-            expectedKeywords: ["Green", "Purple"]
-        },
-        questions: [
-            {
-                questionText: "Few-shot prompting mein 'Few' ka kya matlab hai?",
-                options: ["Koi bhi example nahi", "Kuch examples (usually 2 to 5)", "Poora dataset"],
-                correctOptionIndex: 1
-            }
-        ]
-    }
+    "questions": [
+      {
+        "questionText": "What is the primary benefit of Persona Prompting?",
+        "options": ["Faster AI response", "Changes the tone, expertise level, and perspective of the output", "Increases AI's internal memory", "Automatically fixes code bugs"],
+        "correctOptionIndex": 1
+      }
+    ]
+  },
+
+  // LEVEL 3: Few-Shot Prompting (Professional Version)
+  {
+    "levelNumber": 3,
+    "title": "Few-Shot & Pattern Recognition",
+    "description": "Guide AI through complex logic by providing examples and structural patterns.",
+    "content": [
+      {
+        "topicTitle": "1. Understanding In-Context Learning",
+        "text": "Few-shot prompting involves providing 2-5 examples of 'Input -> Output' pairs. This is crucial for tasks where the AI needs to follow a specific formatting style or custom logic that isn't standard.",
+        "examplePrompt": "Classify these reviews.",
+        "aiResponseExample": "Example 1: 'Great food' -> Positive. Example 2: 'Slow service' -> Negative. Example 3: 'Average taste' -> Neutral. Input: 'Ambience was good but pricey' -> Output:"
+      },
+      {
+        "topicTitle": "2. Structure and Consistency",
+        "text": "Consistency in example formatting is key. If your examples use 'Input: / Output:', the AI will replicate that exact structure. This reduces the need for long explanations.",
+        "examplePrompt": "Convert dates.",
+        "aiResponseExample": "2024/01/01 -> Jan 1st, 24. 2024/12/25 -> Dec 25th, 24. 2026/04/05 ->"
+      }
+    ],
+    "practiceTask": {
+      "instruction": "Provide 3 examples of 'Movie -> Genre' and ask the AI to classify 'Inception'.",
+      "hint": "Format: [Movie Name]: [Genre]. Give 3 clear examples before the question.",
+      "expectedKeywords": ["Sci-Fi", "Pattern", "Example"]
+    },
+    "questions": [
+      {
+        "questionText": "What does 'Few' represent in Few-Shot Prompting?",
+        "options": ["Zero examples", "A small number of examples (usually 2-5) to show a pattern", "A complete dataset of 1000+ entries", "The speed of the AI model"],
+        "correctOptionIndex": 1
+      }
+    ]
+  }
 ];
 
 const seedDatabase = async () => {

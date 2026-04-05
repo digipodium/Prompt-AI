@@ -26,6 +26,10 @@ const userSchema =new mongoose.Schema({
        max:12
 
     },
+      completedLevels:{
+            type:[Number], // Array of level numbers that user has completed
+            default:[]
+      },
 
     // every level record check krne ke liye
     levelHistory:[{

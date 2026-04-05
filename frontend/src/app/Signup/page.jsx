@@ -63,7 +63,7 @@ const Signup = () => {
 
         <form onSubmit={signupForm.handleSubmit} className="space-y-5">
           {/* Name Row */}
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="flex flex-col">
               <label className="text-[10px] font-bold text-slate-400 mb-1.5 uppercase tracking-widest">First Name</label>
               <input
@@ -112,7 +112,7 @@ const Signup = () => {
           </div>
 
           {/* Password Section */}
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="flex flex-col">
               <label className="text-[10px] font-bold text-slate-400 mb-1.5 uppercase tracking-widest">Password</label>
               <input

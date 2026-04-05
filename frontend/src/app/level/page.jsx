@@ -49,11 +49,11 @@ const LevelWorkspace = () => {
   if (!levelData) return <div className="h-screen bg-[#020617] flex items-center justify-center text-blue-400">Loading Journey...</div>;
 
   return (
-    <div className="flex h-screen bg-[#020617] text-slate-100 overflow-hidden font-sans">
+    <div className="flex flex-col md:flex-row h-auto md:h-screen bg-[#020617] text-slate-100 overflow-x-hidden font-sans">
       
       {/* LEFT SIDE: LMS / THEORY (60% Partition) */}
-      <div className="w-[60%] border-r border-blue-900/30 flex flex-col overflow-y-auto custom-scrollbar">
-        <div className="p-8 space-y-10">
+      <div className="w-full md:w-[60%] border-r border-blue-900/30 flex flex-col overflow-y-auto custom-scrollbar">
+        <div className="p-4 md:p-8 space-y-10">
           <header className="flex items-center gap-4">
             <div className="bg-blue-600 p-3 rounded-2xl shadow-lg shadow-blue-600/20">
               <BookOpen className="text-white" size={24} />
@@ -91,7 +91,7 @@ const LevelWorkspace = () => {
       </div>
 
       {/* RIGHT SIDE: AI PLAYGROUND (40% Partition) */}
-      <div className="w-[40%] bg-slate-950/40 flex flex-col relative">
+      <div className="w-full md:w-[40%] bg-slate-950/40 flex flex-col relative border-t md:border-t-0 border-blue-900/30">
         <header className="p-6 border-b border-blue-900/30 flex items-center gap-3">
           <Sparkles className="text-cyan-400" size={20} />
           <h2 className="text-xl font-bold italic">AI Playground</h2>
@@ -105,7 +105,7 @@ const LevelWorkspace = () => {
               <div className="whitespace-pre-wrap">{aiResponse}</div>
             </div>
           ) : (
-            <div className="h-full flex flex-col items-center justify-center text-slate-700 opacity-30 text-center">
+            <div className="h-40 md:h-full flex flex-col items-center justify-center text-slate-700 opacity-30 text-center">
               <Sparkles size={60} className="mb-4" />
               <p className="font-bold">Result will appear here</p>
             </div>

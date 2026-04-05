@@ -51,7 +51,7 @@ const Login = () => {
         <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-cyan-900/20 blur-[120px] rounded-full"></div>
       </div>
 
-      <div className="bg-slate-900/50 backdrop-blur-xl border border-blue-500/20 rounded-3xl shadow-2xl w-full max-w-md p-10">
+      <div className="bg-slate-900/50 backdrop-blur-xl border border-blue-500/20 rounded-3xl shadow-2xl w-full max-w-md p-6 md:p-10">
         
         <div className="text-center mb-10">
           <h1 className="text-3xl font-bold tracking-tight">
